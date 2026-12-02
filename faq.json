@@ -1,13 +1,17 @@
 {
-  "updated": "2026-11-24",
+  "updated": "2026-12-02",
   "summary": {
     "intro": "Si solo vas a leer una cosa, que sea esto. Lo esencial para conseguir entrada a Tomorrowland Bélgica 2027 y no perderte nada.",
     "dates": [
       {
         "when": "2 dic",
-        "what": "Abre el pre-registro",
-        "hour": "15:00 CET",
-        "key": true
+        "what": "Abre el pre-registro (ya abierto)",
+        "hour": "Sigue abierto unos días"
+      },
+      {
+        "when": "Inicio ene",
+        "what": "Email a los First 20",
+        "hour": "Solo a quien le toque"
       },
       {
         "when": "14 ene",
@@ -51,8 +55,8 @@
     "datesNote": "La hora CET es la misma que la de la España peninsular. En Canarias, una hora menos (14:00 y 16:00).",
     "points": [
       {
-        "title": "Pre-regístrate o no podrás comprar",
-        "text": "<p>Crea tu cuenta y apúntate <strong>a partir del 2 de diciembre a las 15:00</strong>. Ese día no se paga nada, pero sin pre-registro no entras a ninguna venta. Mejor que cada persona del grupo tenga su cuenta.</p>",
+        "title": "Pre-regístrate si aún no lo has hecho",
+        "text": "<p>El pre-registro abrió el <strong>2 de diciembre</strong> y sigue abierto unos días: es un solo botón y no se paga nada. Si en tu cuenta aparece el ✅, ya estás. Sin pre-registro no entras a ninguna venta, y mejor que cada persona del grupo tenga su cuenta.</p>",
         "links": [
           "primeros-pasos",
           "pago-2-diciembre"
@@ -80,7 +84,7 @@
       },
       {
         "title": "Prepara la tarjeta antes",
-        "text": "<p>Quita el <strong>límite diario y por compra</strong> y comprueba que acepta pagos en el extranjero. Revolut es la opción más recomendada en el grupo.</p>",
+        "text": "<p>Quita el <strong>límite diario y por compra</strong> y comprueba que acepta pagos en el extranjero. Deja margen: los precios del simulador no son finales y se suman impuestos (en torno a un 3 %). Una tarjeta de débito española o Revolut funcionan bien.</p>",
         "links": [
           "metodos-pago"
         ]
@@ -110,7 +114,7 @@
         {
           "id": "primeros-pasos",
           "q": "¿Qué es lo primero que tengo que hacer?",
-          "a": "<ul><li><strong>Crea tu cuenta</strong> en <a href=\"https://login.tomorrowland.com/register\">login.tomorrowland.com/register</a> (si no la tienes ya).</li><li><strong>Pre-regístrate a partir del 2 de diciembre a las 15:00</strong>. Sin pre-registro no puedes entrar a ninguna venta.</li><li>Desde el 14 de enero, <strong>practica con el simulador</strong> y apunta varias opciones de paquete.</li><li>Antes de la venta, <strong>quita el límite diario de la tarjeta</strong> con la que vayas a pagar.</li></ul>"
+          "a": "<ul><li><strong>Crea tu cuenta</strong> en <a href=\"https://login.tomorrowland.com/register\">login.tomorrowland.com/register</a> (si no la tienes ya).</li><li><strong>Pre-regístrate</strong>: abrió el 2 de diciembre a las 15:00 y sigue abierto unos días. Sin pre-registro no puedes entrar a ninguna venta.</li><li>Desde el 14 de enero, <strong>practica con el simulador</strong> y apunta varias opciones de paquete.</li><li>Antes de la venta, <strong>quita el límite diario de la tarjeta</strong> con la que vayas a pagar.</li></ul>"
         },
         {
           "id": "pago-2-diciembre",
@@ -118,12 +122,12 @@
           "a": "<p>No. Ese día solo pulsas un botón para apuntarte. No hay venta ni pago. Las ventas empiezan el 30 de enero.</p>"
         },
         {
-          "q": "¿Tengo que pre-registrarme justo a las 15:00?",
-          "a": "<p>No hace falta: puedes hacerlo más tarde sin problema, pero que no se te pase. La única ventaja de ser rápido es entrar entre los <strong>First 20</strong>, las primeras 20 personas de cada país, que tienen una venta propia en la que pueden comprar hasta 4 entradas y reciben un aviso por correo. En España es muy difícil, aunque hay gente del grupo que lo ha conseguido.</p><p>No hay truco: buena conexión y estar delante de la pantalla cuando acabe la cuenta atrás.</p>"
+          "q": "Me he pre-registrado tarde, ¿pasa algo?",
+          "a": "<p>No. El pre-registro sigue abierto unos días y la venta del 30 de enero es igual para todos, tanto si te apuntaste a las 15:00 como si lo haces días después. La única ventaja de ser rápido era entrar entre los <strong>First 20</strong>, las primeras 20 personas de cada país, que tienen una venta propia.</p><p>Este año fue un solo botón: sin captcha y sin elegir fin de semana. Si te tocó First 20, te llega un email <strong>a principios de enero de 2027</strong>; si no te llega nada, no te ha tocado. En España es muy difícil, aunque hay gente del grupo que lo ha conseguido algún año.</p>"
         },
         {
-          "q": "¿Dónde está la cuenta atrás del pre-registro?",
-          "a": "<p>En <a href=\"https://my.tomorrowland.com/event/tomorrowland-belgium-2027\">my.tomorrowland.com/event/tomorrowland-belgium-2027</a>, con tu cuenta iniciada. Desde la app se llega tocando la foto de Tomorrowland 2027 (no en \"Descubrir más\"). Cuando llega a cero, la página se actualiza sola con el botón para apuntarte.</p><p class=\"tip\">Para todo lo que requiera rapidez, mejor la web desde un ordenador.</p>"
+          "q": "¿Dónde me pre-registro y cómo sé que está hecho?",
+          "a": "<p>En <a href=\"https://my.tomorrowland.com/event/tomorrowland-belgium-2027\">my.tomorrowland.com/event/tomorrowland-belgium-2027</a>, con tu cuenta iniciada: pulsas el botón y listo. Desde la app se llega tocando la foto de Tomorrowland 2027 (no en \"Descubrir más\").</p><ul><li>Si en esa página aparece el <strong>✅</strong>, estás pre-registrado.</li><li>El email de confirmación puede tardar de minutos a horas. Si no llega pero ves el ✅, está bien.</li></ul><p class=\"tip\">Mejor la web desde un ordenador: la app abre la misma web en un navegador interno.</p>"
         },
         {
           "q": "¿A qué hora es en España?",
@@ -135,7 +139,7 @@
         },
         {
           "q": "Si ya he ido otros años, ¿tengo preferencia?",
-          "a": "<p>Este año, de momento, no se ha anunciado nada. En ediciones anteriores hubo una preventa en diciembre solo para quienes compraron Global Journey el año anterior. Si la hay, llega un correo.</p><p>En el grupo creemos que, si la hay, podría abrirse después del simulador del 14 de enero y antes de la venta del 30.</p>"
+          "a": "<p>Este año, de momento, no se ha anunciado nada. En ediciones anteriores hubo una preventa en diciembre solo para quienes compraron Global Journey el año anterior. Si la hay, llega un correo.</p><p>En el grupo creemos que, si la hay, podría abrirse después del simulador del 14 de enero y antes de la venta del 30.</p><p>A 2 de diciembre sigue sin haber noticias, así que cuenta con que no la haya. Esa preventa era solo para quien compró Global Journey directamente con Tomorrowland: no cuenta haber ido con entrada normal ni con una agencia.</p>"
         },
         {
           "q": "¿Comprar desde un iPhone da ventaja?",
@@ -155,11 +159,19 @@
         {
           "id": "tiempo-compra",
           "q": "¿Cuánto tiempo tengo para comprar cuando entro?",
-          "a": "<p>Unos <strong>7–10 minutos</strong> para elegir paquete, rellenar datos y pagar. Con los nervios se pasan volando.</p><p>Ten apuntado de antemano, de todas las personas: nombre, apellidos, email y la dirección de envío de la caja. Y la tarjeta a mano.</p>"
+          "a": "<p>Unos <strong>7–10 minutos</strong> para elegir paquete, rellenar datos y pagar. Con los nervios se pasan volando.</p><p>Ten apuntado de antemano, de todas las personas: nombre, apellidos, email y la dirección de envío de la caja. Y la tarjeta a mano.</p><p>Las cosas vuelan: en la venta general se agota casi todo en minutos. La de Global Journey dura algo más (de 20 a 40 minutos), porque la gente tarda en pagar y los paquetes se quedan reservados mientras tanto. Los veteranos calculan que hay entre 6 y 7 millones de personas intentando comprar unas 200.000 entradas.</p>"
         },
         {
           "q": "¿Para cuántas personas puedo comprar?",
           "a": "<ul><li><strong>Global Journey:</strong> hasta 6 personas por compra.</li><li><strong>Ventas de entradas y DreamVille:</strong> hasta 4 por cuenta y compra.</li></ul><p>Hay que meter los datos de todas las personas de la compra.</p><p>Una vez dentro de la tienda puedes hacer <strong>dos pedidos seguidos sin volver a la cola</strong>: por ejemplo, uno con hotel para dos personas y otro con camping para cuatro.</p><p class=\"tip warn\">Respeta el límite total. A veces la web te deja pasarte haciendo dos pedidos (por ejemplo, 6 entradas sueltas), pero luego lo revisan y cancelan la compra días después.</p>"
+        },
+        {
+          "q": "Si ya estoy dentro de la tienda, ¿puedo salir y volver sin hacer cola?",
+          "a": "<p>Sí. Una vez que tu cuenta tiene acceso a la tienda, puedes volver a entrar directamente hasta que se agote todo o cierren la venta, aunque recargues o te conectes desde otro dispositivo. No está escrito en ningún sitio oficial, pero es lo que ha pasado otros años.</p><ul><li>Puedes hacer un pedido, pagarlo y empezar otro desde cero, por ejemplo con otra tarjeta.</li><li>En Global Journey también puedes cambiar de fin de semana si en uno no queda lo que buscas.</li><li>Respeta el límite por cuenta: 6 personas en Global Journey y 4 en las ventas de entradas.</li></ul><p class=\"tip warn\">No te confíes: mientras sales y vuelves, lo que querías puede agotarse.</p>"
+        },
+        {
+          "q": "¿Tiene que ir al festival quien compra?",
+          "a": "<p>No. Quien entra a la tienda (el comprador principal) puede comprar para otras personas aunque no vaya. Solo tiene que poner los datos y el email de cada una, y cada persona tiene que tener su cuenta de Tomorrowland creada. Unos días después, las entradas aparecen en sus cuentas.</p>"
         },
         {
           "q": "¿Puedo comprar los dos fines de semana?",
@@ -189,7 +201,7 @@
         },
         {
           "q": "¿Qué son la Belgian Pre-Sale y la First 20 Sale?",
-          "a": "<ul><li><strong>Belgian Pre-Sale</strong> (6 de febrero, 11:00 CET): solo para residentes en Bélgica, porque la pulsera se envía a una dirección postal belga.</li><li><strong>First 20 Sale:</strong> para las 20 primeras personas de cada país que se pre-registran el 2 de diciembre. Pueden comprar hasta 4 entradas y se les avisa por email. Es una oportunidad extra, no una garantía.</li></ul><p>No son nuevas: existen desde hace años.</p>"
+          "a": "<ul><li><strong>Belgian Pre-Sale</strong> (6 de febrero, 11:00 CET): solo para residentes en Bélgica, porque la pulsera se envía a una dirección postal belga.</li><li><strong>First 20 Sale:</strong> para las 20 primeras personas de cada país que se pre-registraron el 2 de diciembre. Se les avisa por email a principios de enero de 2027. Según las <a href=\"https://belgium.tomorrowland.com/en/sales-info/general-terms-conditions/\">condiciones generales</a>, también se puede comprar Global Journey. Es una oportunidad extra, no una garantía.</li></ul><p>Cuenta el <strong>país de residencia</strong> de tu cuenta, no la nacionalidad, y una vez pre-registrado no se puede cambiar.</p><p class=\"tip warn\">No pongas una dirección de otro país para tener más opciones: la pulsera se envía allí, y si la reclamas en el festival comparan tu documentación con los datos de la cuenta. Te arriesgas a quedarte sin entrar.</p>"
         },
         {
           "q": "¿Qué pasa si me falla el pago en mitad de la compra?",
@@ -208,7 +220,7 @@
         {
           "id": "metodos-pago",
           "q": "¿Con qué se puede pagar?",
-          "a": "<ul><li><strong>Tarjeta de débito</strong>: funciona si tienes el dinero en la cuenta y has quitado el límite.</li><li><strong>Tarjeta de crédito.</strong></li><li><strong>Revolut</strong>: la más recomendada en el grupo, se saca rápido y no da problemas si tiene saldo.</li><li>También aparece PayPal como opción.</li></ul><p class=\"tip warn\">Revisa con tu banco el <strong>límite diario</strong> y el <strong>límite por compra</strong> (hay tarjetas con 6.000 € de límite y solo 500 € por operación), y que permita pagos en el extranjero.</p>"
+          "a": "<ul><li><strong>Tarjeta de débito</strong>: funciona si tienes el dinero en la cuenta y has quitado el límite.</li><li><strong>Tarjeta de crédito.</strong></li><li><strong>Revolut</strong>: la más recomendada en el grupo, se saca rápido y no da problemas si tiene saldo.</li><li>También aparece PayPal como opción.</li></ul><p class=\"tip warn\">Revisa con tu banco el <strong>límite diario</strong> y el <strong>límite por compra</strong> (hay tarjetas con 6.000 € de límite y solo 500 € por operación), y que permita pagos en el extranjero.</p><ul><li>La tarjeta <strong>no tiene que ser del comprador</strong> ni de ninguna de las personas de la compra.</li><li><strong>Bizum no sirve</strong>: cada pedido se paga entero de una vez con tarjeta. Si os juntáis varios, pasad el dinero antes a quien vaya a pagar.</li></ul><p class=\"tip\">Amplía el límite con margen: los precios del simulador no son finales y luego se suman impuestos (en torno a un 3 %).</p>"
         },
         {
           "q": "¿Es seguro pagar con PayPal?",
@@ -234,9 +246,21 @@
           "a": "<p>El paquete completo: <strong>transporte</strong> (avión, tren o bus según tu ciudad), <strong>traslados</strong>, <strong>entrada</strong> y <strong>alojamiento</strong> en camping o hotel. Es lo más caro y lo más cómodo, y con él te olvidas hasta julio. Desde que llegas al aeropuerto hay carteles y personal que te indican a dónde ir.</p><p class=\"tip\">Para la primera vez es lo que más recomienda el grupo.</p><p>El alojamiento puede ser <strong>hotel o camping</strong>: con Global Journey también puedes dormir en DreamVille, que es el nombre del camping del festival.</p>"
         },
         {
+          "q": "¿Puedo coger Global Journey sin transporte?",
+          "a": "<ul><li><strong>Con camping, no:</strong> el paquete siempre incluye bus, tren o avión.</li><li><strong>Con hotel, sí:</strong> existe el paquete de hotel sin transporte, con hotel con desayuno, bus diario al festival y la entrada. El vuelo lo compras tú.</li></ul><p class=\"tip\">Truco de algún veterano: coger el paquete más barato con bus, aunque luego no lo uses, para asegurarte la entrada en la venta de Global Journey. Pagas más, pero vas.</p>"
+        },
+        {
+          "q": "Desde España, ¿bus, tren o avión?",
+          "a": "<p>Avión. Los paquetes de bus salen de ciudades relativamente cercanas a Bélgica (Francia y alrededores): mira la <a href=\"https://belgium.tomorrowland.com/en/tickets/global-journey/bus-packages/regular-bus-destinations/\">lista de salidas en bus</a>. En el simulador eliges tu ciudad de salida y ves el precio de cada opción.</p>"
+        },
+        {
+          "q": "Salimos de ciudades distintas, ¿podemos ir juntos con Global Journey?",
+          "a": "<p>En un mismo pedido todos salís de la misma ciudad, y para compartir tienda o habitación tenéis que estar en el mismo pedido. Opciones:</p><ul><li>Uno viaja a la ciudad del otro y salís juntos desde allí.</li><li>Uno compra el paquete con salida desde su ciudad y no usa el transporte: se compra su propio vuelo y os veis allí.</li><li>Cada uno compra por su lado y os juntáis allí (en ese caso, no podréis compartir la misma Easy Tent).</li></ul>"
+        },
+        {
           "id": "precios",
           "q": "¿Cuánto cuesta, más o menos?",
-          "a": "<p>Estimaciones del grupo por persona, con Global Journey y vuelo, de jueves a lunes, a partir de los precios de 2026 (este año suben un poco):</p><ul><li>Camping básico (Magnificent Greens): ~1.150–1.250 €. En 2026, desde Barcelona y llevando tienda propia, salió por 1.203,58 €.</li><li>Easy Tent: ~1.400 €</li><li>Hotel en habitación doble: ~1.500–1.600 €</li><li>Hotel individual: ~1.800–1.900 €</li><li>Montagoe: ~2.000 € o más</li></ul><p>Salir el miércoles en vez del jueves cuesta unos 200 € más.</p><p>Sin viaje: el Full Madness Pass (3 días) costó 432 € en 2026, y la entrada con Magnificent Greens, unos 520 €. Además hay que contar lo que gastes allí en comida y bebida.</p><p class=\"tip\">El precio exacto lo verás en el simulador el 14 de enero, según tu ciudad de salida.</p>"
+          "a": "<p>Estimaciones del grupo por persona, con Global Journey y vuelo, de jueves a lunes, a partir de los precios de 2026 (este año suben un poco):</p><ul><li>Camping básico (Magnificent Greens): ~1.150–1.250 €. En 2026, desde Barcelona y llevando tienda propia, salió por 1.203,58 €.</li><li>Easy Tent: ~1.400 €</li><li>Hotel en habitación doble: ~1.500–1.600 €</li><li>Hotel individual: ~1.800–1.900 €</li><li>Montagoe: ~2.000 € o más</li></ul><p>Salir el miércoles en vez del jueves cuesta unos 200 € más.</p><p>Sin viaje: el Full Madness Pass (3 días) costó 432 € en 2026, y la entrada con Magnificent Greens, unos 520 €. Además hay que contar lo que gastes allí en comida y bebida.</p><p class=\"tip\">El precio exacto lo verás en el simulador el 14 de enero, según tu ciudad de salida.</p><p>Con Global Journey desde España, lo mínimo ronda los 1.200 €. Respecto a comprar solo entrada y camping, el paquete con vuelo sale unos <strong>800–900 € más caro</strong>, a cambio de no preocuparte de nada.</p><p><strong>Gasto allí:</strong> unos 50 € al día si te controlas y 100 € o más si comes y bebes bien. Hay quien recarga 200 € para todo el festival y aún le devuelven dinero.</p>"
         },
         {
           "q": "¿El precio que sale es por persona o por grupo?",
@@ -245,11 +269,11 @@
         {
           "id": "dias-global-journey",
           "q": "¿Qué días incluye Global Journey? ¿Puedo ir de viernes a domingo?",
-          "a": "<p>El paquete normal va de <strong>jueves a lunes</strong>. También puedes salir el miércoles (unos 200 € más) y volver el lunes o el martes. No hay opción de viernes a domingo: si solo puedes esos días, tendrás que ir con entrada suelta y organizar tú el viaje.</p><ul><li><strong>Si llegas el miércoles</strong>, el jueves puedes hacer la Belgian Journey.</li><li><strong>Si vuelves el martes</strong>, el lunes tienes el <strong>Detox Day</strong>: actividades tranquilas, música relajada, masajes y comida sana.</li></ul>"
+          "a": "<p>El paquete normal va de <strong>jueves a lunes</strong>. También puedes salir el miércoles (unos 200 € más) y volver el lunes o el martes. No hay opción de viernes a domingo: si solo puedes esos días, tendrás que ir con entrada suelta y organizar tú el viaje.</p><ul><li><strong>Si llegas el miércoles</strong>, el jueves puedes hacer la Belgian Journey.</li><li><strong>Si vuelves el martes</strong>, el lunes tienes el <strong>Detox Day</strong>: actividades tranquilas, música relajada, masajes y comida sana.</li></ul><p>Las actividades de esos días son sorpresa: no las eliges, te citan en un sitio o te llevan. Están en la <a href=\"https://belgium.tomorrowland.com/en/tickets/global-journey/events/\">web de eventos de Global Journey</a>.</p>"
         },
         {
           "q": "¿Qué es la Belgian Journey?",
-          "a": "<p>Una excursión el jueves para quienes llegan el miércoles con Global Journey. Recorre varios puntos del centro de Bélgica con un pasaporte que te van sellando en cada parada, y al final te dan un regalo (en 2026, la bandera de Tomorrowland). Termina con una fiesta con DJ hasta las 16:00, más o menos.</p><p>Luego, el jueves por la tarde, quien duerme en el camping tiene <strong>The Gathering</strong> en DreamVille, y quien va a hotel tiene su propia fiesta, de 18:00 a 24:00.</p>"
+          "a": "<p>Una excursión el jueves para quienes llegan el miércoles con Global Journey. Recorre varios puntos del centro de Bélgica con un pasaporte que te van sellando en cada parada, y al final te dan un regalo (en 2026, la bandera de Tomorrowland). Termina con una fiesta con DJ hasta las 16:00, más o menos.</p><p>Luego, el jueves por la tarde, quien duerme en el camping tiene <strong>The Gathering</strong> en DreamVille, y quien va a hotel tiene su propia fiesta, de 18:00 a 24:00.</p><p>Funciona como una gymkana por Bruselas: vas a tu ritmo, en el orden que quieras, y en cada parada hay algo (cerveza, dulces, merchandising). Es muy chula, pero se anda mucho: si luego vas a The Gathering, llegarás cansado.</p>"
         },
         {
           "q": "¿Qué es un Party Flight?",
@@ -258,6 +282,10 @@
         {
           "q": "¿Me compensa comprar el vuelo por mi cuenta?",
           "a": "<p>Normalmente no. Este año un vuelo sin maleta facturada ronda los 260–300 €, y con maleta sube bastante. Con Global Journey te entran maleta de mano, maleta facturada, mochila y, si vas de camping, el material de acampada. Además, si vas por libre tienes que organizar los traslados.</p>"
+        },
+        {
+          "q": "¿Cuánto equipaje entra en Global Journey?",
+          "a": "<ul><li><strong>Avión:</strong> maleta de mano, una maleta facturada de unos 23 kg y, si vas de camping, material de acampada aparte. Depende de la aerolínea: mira la <a href=\"https://belgium.tomorrowland.com/en/tickets/global-journey/flight-packages/luggage-allowance/\">tabla oficial de equipaje</a>.</li><li><strong>Bus o tren:</strong> una maleta de 20 kg, equipaje de mano de 7 kg y una tienda de hasta 10 kg.</li></ul><p>No suelen ser muy estrictos, pero tampoco te pases.</p><p class=\"tip\">Si vas de camping, mejor mochila que maleta de cabina: arrastrar ruedas por DreamVille es un suplicio.</p>"
         },
         {
           "q": "¿Puedo usar solo el vuelo de vuelta de Global Journey?",
@@ -280,19 +308,27 @@
         {
           "id": "camping-u-hotel",
           "q": "¿Camping u hotel?",
-          "a": "<p><strong>Hotel:</strong> cama, ducha, desayuno y enchufes. Un bus te lleva al festival hacia las 12:00, pero la vuelta de madrugada implica una buena caminata hasta la explanada de buses. Por la mañana no hay ambiente.</p><p><strong>Camping:</strong> te levantas ya dentro, hay actividades por la mañana, haces más piña y el jueves está The Gathering, la fiesta de bienvenida del camping. Los baños y duchas están muy limpios.</p><p>La mayoría del grupo prefiere el camping. Con Global Journey, la diferencia entre camping básico y hotel puede ser de unos 700 €.</p>"
+          "a": "<p><strong>Hotel:</strong> cama, ducha, desayuno y enchufes. Un bus te lleva al festival hacia las 12:00, pero la vuelta de madrugada implica una buena caminata hasta la explanada de buses. Por la mañana no hay ambiente.</p><p><strong>Camping:</strong> te levantas ya dentro, hay actividades por la mañana, haces más piña y el jueves está The Gathering, la fiesta de bienvenida del camping. Los baños y duchas están muy limpios.</p><p>La mayoría del grupo prefiere el camping. Con Global Journey, la diferencia entre camping básico y hotel puede ser de unos 700 €.</p><p>El <strong>desayuno solo va incluido con hotel</strong>; en el camping se compra aparte. Si vas a hotel, los que están cerca del aeropuerto suelen quedar más cerca del festival que los del centro de las ciudades.</p>"
         },
         {
           "q": "Voy solo, ¿qué alojamiento puedo coger?",
           "a": "<ul><li><strong>Magnificent Greens:</strong> perfecto, llevas tu propia tienda o alquilas una allí.</li><li><strong>Easy Tent:</strong> las tiendas montadas son para dos (no hay de una). Si vas solo, pagas las dos plazas.</li><li><strong>Relax Room (Montagoe):</strong> otros años se podía coger para una persona con Global Journey, pagando más que la mitad del precio doble. Se agota rápido.</li><li><strong>Hotel:</strong> se puede, pero sale caro.</li></ul><p class=\"tip\">Muchos van solos a MG y allí se juntan con el grupo para acampar cerca.</p>"
         },
         {
+          "q": "Somos tres, ¿cómo dormimos?",
+          "a": "<ul><li><strong>Easy Tent:</strong> hay de 2 y de 4 personas, no de 3.</li><li><strong>No podéis meter a un tercero</strong> en una tienda de dos: la pulsera solo da acceso a la zona de tu alojamiento.</li><li><strong>Magnificent Greens:</strong> cada uno compra su plaza y lleváis la tienda que queráis, del tamaño que queráis.</li><li><strong>Hotel:</strong> no hay habitaciones triples. Hay dobles, individuales (más caras) u hostel con habitaciones de 4 o 6 personas.</li></ul>"
+        },
+        {
           "q": "¿De dónde saco la tienda si voy a Magnificent Greens?",
-          "a": "<ul><li>Llévala en la maleta facturada (una de Decathlon barata sirve).</li><li>Cómprala online en un Decathlon de Bélgica con recogida en tienda.</li><li>Busca en Wallapop: hay mucha de segunda mano.</li><li>Alquílala allí o compra una tienda individual en la web oficial.</li></ul><p>Las de Easy Tent, si las desmontas el lunes, te las puedes quedar de recuerdo.</p>"
+          "a": "<p>En Magnificent Greens hay tres paquetes, y en todos la tienda te la montas tú:</p><ul><li><strong>1 persona sin nada</strong>: llevas tu propio material. Es lo que hace la mayoría.</li><li><strong>1 persona con tienda</strong>: te dan tienda, colchón y saco para montar.</li><li><strong>2 personas con tienda</strong>: tienda doble, colchón doble y dos sacos. Es pequeña: si vais dos, mejor dos tiendas individuales.</li></ul><p>Si llevas la tuya, suele salir más barato y estarás más cómodo:</p><ul><li>Llévala en la maleta facturada (con Global Journey entra el material de camping). Una de Decathlon sirve.</li><li>Cómprala online en un Decathlon de Bélgica con recogida en tienda.</li><li>En Wallapop hay Easy Tent de otros años por 50–100 €, y otras tiendas de segunda mano.</li></ul><p class=\"tip\">Mejor de doble capa, y que nada toque la tela por dentro: así no cala aunque llueva. Mucha gente abandona el material el lunes, y hay quien vuelve con tienda, saco y colchón sin haberlos comprado.</p>"
         },
         {
           "q": "¿Puedo comprar entrada con camping y dormir en un apartamento?",
           "a": "<p>Sí, se puede, pero el traslado diario corre de tu cuenta. Hay shuttles desde Bruselas; taxi y Uber salen carísimos esos días. Además, los taxis solo pueden dejarte en el <strong>Kiss &amp; Ride</strong> (si no, les multan) y hay muchas carreteras cortadas con controles.</p><p>Ojo: la entrada de camping y la de hotel son accesos distintos, así que consulta en el grupo cómo lo hizo quien ya lo probó.</p>"
+        },
+        {
+          "q": "Si compro camping sin Global Journey y llego el miércoles, ¿dónde duermo?",
+          "a": "<p>Fuera. DreamVille abre el jueves y cierra el lunes por la mañana, así que las noches del miércoles y del lunes tienes que buscarte alojamiento. Mira los <a href=\"https://belgium.tomorrowland.com/en/practical/opening-hours/\">horarios oficiales</a>.</p><p>Con Global Journey no te pasa: si sales el miércoles o vuelves el martes, esas noches de hotel van incluidas.</p>"
         },
         {
           "q": "¿Puedo ir en coche?",
@@ -315,12 +351,12 @@
           "a": "<p>Es muy raro. Muchos ponen candado a la tienda y alquilan una taquilla entre varios para dejar llaves, cartera y documentación. En el festival llevas solo el móvil y la pulsera.</p><p class=\"tip warn\">La guía de r/Tomorrowland es menos optimista: avisa de que en DreamVille hay robos y de que algunos ladrones rajan las tiendas. No dejes nada de valor dentro. Las Easy Tent ya traen candado.</p>"
         },
         {
-          "q": "¿Se puede llevar bebida al camping?",
-          "a": "<p>Sí, en el camping se puede tener alcohol, siempre en <strong>plástico o en lata: no se permite cristal</strong>. El primer día revisan la maleta por encima. Dentro del festival las copas son caras (unos 14 €).</p>"
+          "q": "¿Se puede llevar bebida y comida al camping?",
+          "a": "<p>Sí, en el camping se puede tener alcohol, siempre en <strong>plástico o en lata: no se permite cristal</strong>. El primer día revisan la maleta por encima. Dentro del festival las copas son caras (unos 14 €).</p><p>Comida también: toda la que quieras que no necesite nevera, como embutido y queso envasados al vacío. Al recinto del festival, en cambio, no se puede entrar nada.</p>"
         },
         {
           "q": "¿Qué consejos hay para el camping?",
-          "a": "<ul><li><strong>Llegar más tarde</strong> tiene ventajas: acabas más al fondo, pero con más espacio y menos ruido de noche. Magnificent Greens se suele llenar desde la entrada 2 (este) hacia la entrada 1 (oeste).</li><li><strong>Un carrito</strong> para el material: se anda mucho y hay tablones de madera por todo DreamVille, así que rueda bien.</li><li><strong>Sombra:</strong> casi no hay árboles. Una carpa para el grupo cuesta unos 40 € y protege del sol y la lluvia. Si hay viento fuerte, el personal desmonta las carpas.</li><li><strong>Tienda de calidad</strong> y bien sujeta: algunas de las que venden allí no aguantan un temporal.</li><li><strong>Abrigo para dormir</strong>, bolsas de basura o estancas para la ropa, chanclas para la ducha, toallitas y cinta americana.</li><li>Hay barbacoas y hamacas gratis.</li><li>Los sacos de las Easy Tent son de talla única.</li></ul><p class=\"tip\">Más consejos en la <a href=\"/guia-festival#dreamville\">Guía del festival</a>.</p>"
+          "a": "<ul><li><strong>Llegar más tarde</strong> tiene ventajas: acabas más al fondo, pero con más espacio y menos ruido de noche. Magnificent Greens se suele llenar desde la entrada 2 (este) hacia la entrada 1 (oeste).</li><li><strong>Un carrito</strong> para el material: se anda mucho y hay tablones de madera por todo DreamVille, así que rueda bien.</li><li><strong>Sombra:</strong> casi no hay árboles. Una carpa para el grupo cuesta unos 40 € y protege del sol y la lluvia. Si hay viento fuerte, el personal desmonta las carpas.</li><li><strong>Tienda de calidad</strong> y bien sujeta: algunas de las que venden allí no aguantan un temporal.</li><li><strong>Abrigo para dormir</strong>, bolsas de basura o estancas para la ropa, chanclas para la ducha, toallitas y cinta americana.</li><li>Hay barbacoas y hamacas gratis.</li><li>Los sacos de las Easy Tent son de talla única.</li></ul><p class=\"tip\">Más consejos en la <a href=\"/guia-festival#dreamville\">Guía del festival</a>.</p><ul><li>Al llegar suele haber <strong>voluntarios que te llevan el equipaje gratis</strong> hasta tu sitio: si te lo ofrecen, acéptalo.</li><li>Deja las zapatillas dentro de la tienda por si llueve, y lleva un par de recambio.</li><li><strong>Tapones para dormir</strong>: casi imprescindibles. Por la noche puede haber fiesta en la tienda de al lado.</li></ul>"
         }
       ]
     },
@@ -346,7 +382,7 @@
         },
         {
           "q": "¿Qué tiempo hace?",
-          "a": "<p>De todo, incluso en un mismo día: calor fuerte, lluvia y frío. Las noches son húmedas y frescas.</p><p class=\"tip\">Lleva un buen saco, aislante para el suelo y algo de abrigo para la noche.</p><p>Para el día, un chubasquero y calzado que no se moje.</p>"
+          "a": "<p>De todo, incluso en un mismo día: calor fuerte, lluvia y frío.</p><ul><li><strong>De día:</strong> entre 15 y 34 °C, con sol que quema o lluvia torrencial.</li><li><strong>De noche:</strong> entre 10 y 14 °C, con muchísima humedad.</li></ul><p class=\"tip\">Lleva un buen saco, aislante para el suelo y un pijama de abrigo para dormir. Por la mañana mira el tiempo y decide qué te llevas al festival: un chubasquero y unos calcetines de recambio en la mochila te salvan el día.</p>"
         },
         {
           "q": "¿Cómo son las duchas y los baños?",
@@ -366,7 +402,7 @@
         },
         {
           "q": "¿Cuándo llega la pulsera?",
-          "a": "<p>En una caja que llega a finales de junio o principios de julio a la dirección de envío que pusiste al comprar.</p>"
+          "a": "<p>En una caja que llega a finales de junio o principios de julio a la dirección de envío que pusiste al comprar.</p><p>La dirección de envío se pone al comprar. Si te mudas antes del envío, escribe a soporte para cambiarla. Si la caja no llega, puedes pedir la pulsera en el festival con tu documentación y el PDF de la compra.</p>"
         },
         {
           "q": "¿Cuándo se sabe qué DJs tocan?",
@@ -394,11 +430,19 @@
         },
         {
           "q": "¿Qué tengo que llevar?",
-          "a": "<ul><li>Calzado cómodo que se pueda ensuciar.</li><li>Crema solar (en los puntos de información la dan gratis) y gafas de sol.</li><li>Chubasquero: ya no regalan ponchos, y allí cuestan 6 perlas.</li><li>Tapones para los oídos, para los conciertos y para dormir.</li><li>Pantalón con bolsillos de cremallera o riñonera: hay carteristas, sobre todo cerca del Mainstage.</li><li>Botiquín básico y la medicación, con informe médico si lleva receta.</li><li>Una bolsa estanca para el móvil y la documentación.</li><li>Todo impreso o con copia en el móvil: entradas, reservas y recibos.</li></ul><p class=\"tip\">La lista completa está en la <a href=\"/guia-festival#que-llevar\">Guía del festival</a>.</p>"
+          "a": "<ul><li>Calzado cómodo que se pueda ensuciar.</li><li>Crema solar (en los puntos de información la dan gratis) y gafas de sol.</li><li>Chubasquero: ya no regalan ponchos, y allí cuestan 6 perlas.</li><li>Tapones para los oídos, para los conciertos y para dormir.</li><li>Pantalón con bolsillos de cremallera o riñonera: hay carteristas, sobre todo cerca del Mainstage.</li><li>Botiquín básico y la medicación, con informe médico si lleva receta.</li><li>Una bolsa estanca para el móvil y la documentación.</li><li>Todo impreso o con copia en el móvil: entradas, reservas y recibos.</li></ul><p class=\"tip\">La lista completa está en la <a href=\"/guia-festival#que-llevar\">Guía del festival</a>.</p><p><strong>Calzado:</strong> zapatillas de running con buena suela y que ya hayas usado. Si no son impermeables, lleva calcetines de recambio en la mochila. Unas plantillas buenas ayudan.</p><p><strong>Botiquín del grupo:</strong> ibuprofeno, paracetamol, omeprazol, Fortasec, sales o pastillas de electrolitos y melatonina para dormir. Lleva la receta de lo que la necesite, aunque en la práctica casi nunca la piden.</p>"
+        },
+        {
+          "q": "¿Hacen falta tapones para los oídos?",
+          "a": "<p>Muy recomendables, aunque no los uses todo el rato:</p><ul><li><strong>Escenarios cerrados</strong> (como el Freedom Stage): ahí sí hacen falta.</li><li><strong>Al aire libre</strong>: normalmente no, salvo que te pongas junto a los altavoces.</li><li><strong>Para dormir en el camping</strong>: casi imprescindibles.</li></ul><p>Loop es la marca que colabora con Tomorrowland, pero hay otras más baratas que funcionan igual (por ejemplo, Alpine), y las de festival dejan oír bien la música.</p>"
         },
         {
           "q": "¿Necesito saber inglés?",
           "a": "<p>Apenas. Hay muchísimos españoles y latinos, y para pedir te apañas con lo básico.</p>"
+        },
+        {
+          "q": "¿Merece la pena pagar el VIP?",
+          "a": "<p>Para la mayoría del grupo, no. Solo hay zona VIP en algunos escenarios, hay sitios a los que no entras ni con VIP y, al ir de un escenario a otro, apenas lo aprovechas. Lo mejor son los baños y algún aperitivo.</p><p>Los escenarios son altos: aunque seas bajito, se ve bien desde casi cualquier sitio. Y entre la gente suele haber un tapón a mitad de pista: si lo pasas, delante hay más espacio.</p>"
         }
       ]
     },
@@ -409,7 +453,7 @@
         {
           "id": "ofertas-antes-de-venta",
           "q": "Alguien me ofrece entradas ya. ¿Es fiable?",
-          "a": "<p class=\"tip warn\"><strong>No.</strong> Hasta que empiezan las ventas oficiales nadie tiene entradas: ni particulares, ni agencias, ni travel partners. Si te piden una transferencia por adelantado, es una estafa o una reventa inflada.</p><p>El patrón típico: te escriben por Instagram después de que preguntes algo en redes y te meten prisa (\"si no pagas ahora, en enero costará más de 1.000 €\"). Necesitan tu dinero por adelantado para comprar ellos en la venta oficial y quedarse la diferencia.</p><p>Ejemplos que han llegado al grupo: Magnificent Greens a 850 € (precio oficial, unos 520 €) o entradas sueltas a 990 € (el Full Madness Pass costó 432 € en 2026). Y si una oferta es igual o más barata que el precio oficial, desconfía todavía más. Consulta en el grupo antes de pagar nada a nadie.</p>"
+          "a": "<p class=\"tip warn\"><strong>No.</strong> Hasta que empiezan las ventas oficiales nadie tiene entradas: ni particulares, ni agencias, ni travel partners. Si te piden una transferencia por adelantado, es una estafa o una reventa inflada.</p><p>El patrón típico: te escriben por Instagram después de que preguntes algo en redes y te meten prisa (\"si no pagas ahora, en enero costará más de 1.000 €\"). Necesitan tu dinero por adelantado para comprar ellos en la venta oficial y quedarse la diferencia.</p><p>Ejemplos que han llegado al grupo: Magnificent Greens a 850 € (precio oficial, unos 520 €) o entradas sueltas a 990 € (el Full Madness Pass costó 432 € en 2026). Y si una oferta es igual o más barata que el precio oficial, desconfía todavía más. Consulta en el grupo antes de pagar nada a nadie.</p><p class=\"tip warn\">Estos días circulan perfiles que te ofrecen \"reservar\" entradas antes de la venta y te dicen que sin ellos no vas a conseguir nada. Nadie tiene entradas antes del 30 de enero. El orden sensato es: primero las ventas oficiales, luego los travel partners que aparecen en la web oficial y, como último recurso, una reventa de alguien de confianza.</p>"
         },
         {
           "q": "¿Qué son los travel partners?",

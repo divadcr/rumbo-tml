@@ -141,6 +141,12 @@ export const ZONE_OPTIONS: Record<Zone, Choice[]> = {
       text: "Tienda espaciosa tipo safari con terraza, suelo de madera y camas reales.",
     },
     {
+      key: "dreamlodge-spectacular",
+      title: "Spectacular DreamLodge",
+      name: "Spectacular DreamLodge 2P Package",
+      text: "Versión más grande de la DreamLodge: más alargada, con un pequeño sofá y extras como toallas y chanclas de Tomorrowland.",
+    },
+    {
       key: "kokono",
       title: "Kokono",
       name: "Kokono 2P Package",
